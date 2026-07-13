@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Buku Cinere</title>
+
+    <!-- =======================
+
+
+    <!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            AOS.init({ duration: 800, once: true });
+        });
+    </script>
+
+ <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-[#f5f5f3]">
+
+<!-- TOP BAR -->
+<header class="bg-[#eddfb1] border-b-4 border-[#ac3325]">
+    <div class="max-w-6xl mx-auto flex items-center justify-center gap-4 py-4">
+        <img src="assets/images/logo.png" class="w-16 h-16 object-contain">
+
+        <h1 class="retro text-[#5a7e99] text-3xl md:text-5xl">
+            TOKO BUKU CINERE
+        </h1>
+    </div>
+</header>
+
+
+<!-- MAIN -->
+<main class="page-swipe min-h-screen flex justify-center px-4 py-6 pb-32">
+
+<section class="w-full max-w-[430px] bg-white rounded-[34px] shadow-xl p-5">
+
+<div class="stack-wrapper">
+
+    <div id="cardStack" class="card-stack">
+
+        <div class="stack-card"><img src="assets/images/header-1.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-2.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-3.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-4.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-5.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-6.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-7.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-8.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-9.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-10.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-11.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-12.jpg"></div>
+        <div class="stack-card"><img src="assets/images/header-13.jpg"></div>
+
+    </div>
+
+</div>
+
+<div id="lightbox">
+
+    <img id="zoomImage">
+
+</div>
+
+<!-- TITLE -->
+<div class="relative mt-6 text-center overflow-hidden">
+
+    <h1 class="title-ink retro text-[#5B4334] text-[45px]">
+        TOKO BUKU CINERE
+    </h1>
+
+</div>
+
+
+        <!-- DESCRIPTION -->
+
+        <div class="relative mt-5">
+
+    <!-- Stamp -->
+    <img
+    src="assets/images/logo-2.png"
+    class="stamp absolute left-1/2 top-[51%]
+           -translate-x-1/2 -translate-y-1/2
+           w-72 opacity-[0.15] pointer-events-none">
+
+    <p class="relative z-10 sf-regular text-[#8B6B56] text-[15px] leading-7 text-justify">
+
+        <span class="dropcap">H</span>ave you ever stumbled upon a bookstore that somehow knows exactly what you're looking for before you do?
+
+        <br><br>
+
+        We're glad you're here!
+
+        <br><br>
+
+        The story of Toko Buku Cinere began in 1995 as a modest family-owned library. In time, stewardship of the shop was passed on to relatives, allowing it to continue its quiet role as both a neighborhood business and a welcoming place for anyone who simply wanted to browse, read, or lose track of time among the shelves.
+
+        <br><br>
+
+        Much of the collection has always consisted of pre-loved books. Rather than chasing the newest releases, Toko Buku Cinere believes that a good book doesn't lose its worth with age.
+
+        <br><br>
+
+        You're welcome to stop by anytime.
+
+    </p>
+
+</div>
+
+
+        <!-- BENTO GRID -->
+        <div class="mt-8 space-y-5">
+
+            <!-- CARD 1 -->
+            <div class="bg-[#f5f5f3] p-5 rounded-[24px] hover:-translate-y-1 hover:shadow-lg transition"
+                data-aos="fade-up">
+
+                <h2 class="sf-heavy text-[#5B4334] text-[24px]">
+                    IN RETROSPECT
+                </h2>
+
+                <p class="sf-regular text-[#8B6B56] text-[14px] mt-3 leading-6 text-justify">
+
+                    The following section contains the documented history of Toko Buku Cinere, beginning with a family library founded in 1985 by Kautsar Wira Kusuma.
+
+                </p>
+
+                <a href="retrospect.html"
+                   class="inline-flex mt-4 items-center gap-2 sf-heavy text-[#5B4334]">
+                    Continue <span>→</span>
+                </a>
+
+            </div>
+
+            <!-- CARD 2 --> 
+             <div class="bg-[#f5f5f3] p-5 rounded-[24px] hover:-translate-y-1 hover:shadow-lg transition"
+                 data-aos="fade-up">
+    <!-- TITLE -->
+    <h2 class="sf-heavy text-[#5B4334] text-[22px] mb-4">
+        RECENTLY ADDED
+    </h2>
+
+    <!-- SLIDER WRAPPER -->
+    <div class="overflow-hidden rounded-[24px] bg-[#f5f5f3] p-4">
+
+        <!-- TRACK -->
+        <div id="recentSlider" class="flex gap-4 w-max transition-transform duration-700 ease-in-out">
+
+            <img src="assets/images/1984.jpg"
+                 class="w-[160px] h-[220px] object-cover rounded-[18px] shadow">
+
+            <img src="assets/images/hilanglah-si-anak-hilang.jpg"
+                 class="w-[160px] h-[220px] object-cover rounded-[18px] shadow">
+
+            <img src="assets/images/jalan-tak-ada-ujung.jpg"
+                 class="w-[160px] h-[220px] object-cover rounded-[18px] shadow">
+
+            <img src="assets/images/percikan-revolusi-subuh.jpg"
+                 class="w-[160px] h-[220px] object-cover rounded-[18px] shadow">
+
+            <img src="assets/images/pergaulan-orang-buangan.jpg"
+                 class="w-[160px] h-[220px] object-cover rounded-[18px] shadow">
+
+            <img src="assets/images/the-metamorphosis.jpg"
+                 class="w-[160px] h-[220px] object-cover rounded-[18px] shadow">
+
+        </div>
+    </div>
+
+    <!-- DESCRIPTION -->
+    <p class="sf-regular text-[#8B6B56] text-[15px] leading-7 text-justify mt-4">
+        The latest additions to our ever-growing shelves, featuring newly arrived titles across a range of genres and subjects. Check back often—there's always something new to discover.
+    </p>
+
+    <a href="books.html"
+   class="inline-flex mt-4 items-center gap-2 sf-heavy text-[#5B4334]
+          transition-all duration-300 hover:-translate-y-1 hover:gap-3">
+    Continue <span>→</span>
+</a>
+            
+
+        </div>
+<div class="bg-[#f5f5f3] p-5 rounded-[24px] hover:-translate-y-1 hover:shadow-lg transition"
+     data-aos="fade-up">
+
+    <h2 class="sf-heavy text-[#5B4334] text-[22px] mb-4">
+        OUR POSTBOX
+    </h2>
+
+    <p class="sf-regular text-[#8B6B56] text-[14px] text-justify leading-7 mt-3">
+        Should you have any questions, recommendations, or simply wish to leave us a note, you’ll find us here.
+    </p>
+
+    <div class="mt-6 space-y-4">
+        <!-- Yahoo -->
+        <div class="bg-white p-4 rounded-[18px] shadow-sm border border-[#eee]">
+            <h3 class="sf-heavy text-[#5B4334] text-[16px]">YAHOO MAIL</h3>
+            <a href="mailto:tokobukucinere@yahoo.com"
+               class="sf-regular text-[#8B6B56] text-[14px] mt-2 inline-block hover:underline">
+                SEND US EMAIL →
+            </a>
+        </div>
+
+        <!-- Instagram -->
+        <div class="bg-white p-4 rounded-[18px] shadow-sm border border-[#eee]">
+            <h3 class="sf-heavy text-[#5B4334] text-[16px]">INSTAGRAM</h3>
+            <a href="https://instagram.com/tokobuku.cinere"
+               class="sf-regular text-[#8B6B56] text-[14px] mt-2 inline-block hover:underline">
+                VISIT OUR INSTAGRAM →
+            </a>
+        </div>
+
+    </div>
+</div>
+<div class="mt-8 bg-[#f5f5f3] p-5 rounded-[24px] hover:-translate-y-1 hover:shadow-lg transition"
+     data-aos="fade-up">
+
+    <h2 class="sf-heavy text-[#5B4334] text-[24px]">
+                    PAY US A VISIT
+                </h2>
+
+    <p class="sf-regular text-[#8B6B56] text-[14px] text-justify leading-7 mt-3">
+        If you’re ever in the neighborhood, we’d be delighted to welcome you in person. Visit our bookstore at the address below.
+    </p>
+
+    <div class="mt-6 bg-white p-5 rounded-[20px] border border-white">
+
+        <iframe
+            src="https://www.google.com/maps?q=Cinere%20Depok%20Indonesia&output=embed"
+            width="100%"
+            height="220"
+            style="border:0;"
+            loading="lazy">
+        </iframe>
+
+        <p class="mt-4 sf-regular text-[#8B6B56] text-[14px] leading-6">
+            Jl. H. Sairi No. 12, Cinere, Depok 16514<br>
+            Di Sebelah Kiri Toko Barang Antik Tiga Zaman
+        </p>
+
+    </div>
+</div>
+<div class="bg-[#f5f5f3] p-5 rounded-[24px] hover:-translate-y-1 hover:shadow-lg transition"
+                data-aos="fade-up">
+
+                <h2 class="sf-heavy text-[#5B4334] text-[24px]">
+                    ABOUT OUR DONATION
+                </h2>
+
+                <p class="sf-regular text-[#8B6B56] text-[14px] mt-3 leading-6 text-justify">
+
+                    Got books you no longer reach for? Send them our way, and we’ll help them find readers who will. Think of it as passing a good recommendation forward.
+                </p>
+
+                <a href="donation.html"
+                   class="inline-flex mt-4 items-center gap-2 sf-heavy text-[#5B4334]">
+                    Continue <span>→</span>
+                </a>
+
+                        </div>
+
+        </div>
+
+    </div>
+<!-- CRUCIAL INFORMATION -->
+<div class="mt-8 bg-[#f5f5f3] p-5 rounded-[24px] hover:-translate-y-1 hover:shadow-lg transition"
+     data-aos="fade-up">
+
+    <!-- Title -->
+    <h2 class="sf-heavy text-[#5B4334] text-[22px]">
+        CRUCIAL INFORMATION
+    </h2>
+
+    <!-- Description -->
+    <p class="sf-regular text-[#8B6B56] text-[14px] leading-7 text-justify mt-3">
+        Find essential updates on humanitarian causes, emergency responses, and
+        community initiatives from around the world. We bring together reliable
+        information to help you stay informed and inspire meaningful action.
+
+    </p>
+
+    <div class="mt-3 pt-6 border-t border-[#eee] text-center" data-aos="fade-up">
+
+    </div>
+    <!-- COLLECTIONS -->
+<div class="flex gap-7 overflow-x-auto snap-x snap-mandatory pb-2">
+
+    <!-- OCHA -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/OCHA.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                OCHA (United Nations Office for the Coordination of Humanitarian Affairs)
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                In February 2024, OCHA and WHO evacuated critically ill patients from Nasser Medical Complex in Gaza.
+            </p>
+
+            <a href="https://www.unocha.org/" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- UNRWA -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/unrwa.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                UNRWA (United Nations Relief and Works Agency for Palestine Refugees)
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                UNRWA provides education, primary health care, relief, social services, infrastructure support, microfinance, and emergency humanitarian assistance for...
+            </p>
+
+            <a href="https://www.unrwa.org/" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- PRCS -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/PRCS.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                PRCS (Palestinian Red Crescent Society)
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                The Palestinian Red Crescent Society is an independent humanitarian organization and an official member of the International Red Cross and Red Crescent Movement.
+            </p>
+
+            <a href="https://www.palestinercs.org/ar" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- ICRC -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/ICRC.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                ICRC (International Committee of the Red Cross) 
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                The International Committee of the Red Cross is a neutral and independent organization providing humanitarian protection and assistance during...
+            </p>
+
+            <a href="https://www.icrc.org/en" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- UNICEF -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/UNICEF.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                UNICEF (United Nations International Children's Emergency Fund)
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                UNICEF works in more than 190 countries to protect children's rights, improve education and healthcare, and support children during emergencies worldwide.
+            </p>
+
+            <a href="https://www.unicef.org/" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- MSF -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/MSP.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                MSF (Médecins Sans Frontières / Doctors Without Borders)
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                Médecins Sans Frontières provides emergency medical care for people affected by conflict, disasters, epidemics, and limited access to healthcare.
+            </p>
+
+            <a href="https://www.msf.org/" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+    </div>
+
+    <!-- WFP -->
+    <div class="min-w-[240px] max-w-[240px] bg-white rounded-[20px] shadow hover:-translate-y-1 hover:shadow-lg transition overflow-hidden snap-center flex flex-col">
+        <img src="assets/images/WFP.jpg" class="w-full h-36 object-cover">
+
+        <div class="p-4 flex flex-col h-[260px]">
+
+            <h4 class="sf-heavy text-[#5B4334] text-[16px] text-left">
+                WFP (World Food Programme)
+            </h4>
+
+            <p class="sf-regular text-[#8B6B56] text-[13px] leading-6 mt-2 text-left flex-1">
+                The World Food Programme delivers life-saving food assistance during emergencies while helping communities strengthen resilience against hunger.
+            </p>
+
+            <a href="https://www.wfp.org/" target="_blank"
+                class="inline-flex items-center gap-2 sf-heavy text-[#5B4334] hover:gap-3 transition-all">
+                More Info <span>→</span>
+            </a>
+
+        </div>
+
+</div>
+
+</div>
+
+<a href="crucial.html"
+    class="inline-flex mt-11 items-center gap-2 sf-heavy text-[#5B4334]">
+    Continue <span>→</span>
+</a>
+</div>
+
+</div><!-- FOOTER -->
+
+<div class="mt-10 pt-6 border-t border-[#eee] text-center" data-aos="fade-up">
+
+    <img
+        src="assets/images/logo.png"
+        alt="Toko Buku Cinere Logo"
+        class="w-20 h-20 mx-auto mb-3 opacity-80">
+
+    <p class="sf-regular text-[#8B6B56] text-sm">
+    © TOKO BUKU CINERE
+</p>
+
+</div>
+
+
+</section>
+
+</main>
+
+<nav id="floatingNav"
+class="fixed bottom-6 left-1/2 -translate-x-1/2
+bg-white border border-[#eddfb1]
+rounded-full shadow-xl
+px-3 py-2
+z-50 max-w-[390px] w-[92%]">
+
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar whitespace-nowrap scroll-smooth snap-x snap-mandatory">
+
+    <!-- HOME -->
+
+    <a href="index.html"
+       class="nav-item active">
+
+        <!-- HOME ICON -->
+        <svg xmlns="http://www.w3.org/2000/svg"
+             fill="none"
+             viewBox="0 0 24 24"
+             stroke-width="2"
+             stroke="currentColor"
+             class="w-5 h-5">
+
+            <path stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M2.25 12L12 3l9.75 9M4.5 10.5V21h15V10.5"/>
+
+        </svg>
+
+        <span>Home</span>
+
+    </a>
+
+
+
+    <!-- RETROSPECT -->
+
+    <a href="retrospect.html"
+       class="nav-item">
+
+        <svg viewBox="0 0 100 100"
+             class="w-5 h-5">
+
+            <polygon
+            points="50,10 92,88 8,88"
+            fill="currentColor"/>
+
+        </svg>
+
+        <span>In Retrospect</span>
+
+    </a>
+
+
+
+
+    <!-- BOOKS -->
+
+    <a href="books.html"
+       class="nav-item">
+
+        <svg viewBox="0 0 100 100"
+             class="w-5 h-5">
+
+            <circle
+            cx="50"
+            cy="50"
+            r="34"
+            fill="currentColor"/>
+
+        </svg>
+
+        <span>Recently Added</span>
+
+    </a>
+
+
+
+
+    <!-- DONATION -->
+
+    <a href="donation.html"
+       class="nav-item">
+
+        <svg viewBox="0 0 100 100"
+             class="w-5 h-5">
+
+            <rect
+            x="18"
+            y="18"
+            width="64"
+            height="64"
+            rx="10"
+            fill="currentColor"/>
+
+        </svg>
+
+        <span>Donation</span>
+
+    </a>
+
+
+
+
+    <!-- CRUCIAL -->
+
+    <a href="crucial.html"
+       class="nav-item">
+
+        <svg viewBox="0 0 100 100"
+             class="w-5 h-5">
+
+            <path
+            fill="currentColor"
+            d="M50 8
+            L61 36
+            L92 36
+            L67 55
+            L77 88
+            L50 69
+            L23 88
+            L33 55
+            L8 36
+            L39 36Z"/>
+
+        </svg>
+
+        <span>Crucial</span>
+
+    </a>
+
+</div>
+
+</nav>
+<!-- 🔥 INI YANG PALING PENTING -->
+<script src="script.js"></script>
+
+</body>
+</html>
